@@ -1,0 +1,12 @@
+http://localhost:3000
+
+####
+POST http://localhost:3000/auth/register
+Content-Type:application/json
+
+{
+    "email":"komal@gmail.com",
+    "password":"password"
+}
+
+
